@@ -86,6 +86,8 @@ public class Main {
 
         System.out.println("\nCopy proof:");
 
+        System.out.println("Copy first song: " + copy[0]);
+
         System.out.println("Original playlist first song: "
                 + p1.get(0));
     }
