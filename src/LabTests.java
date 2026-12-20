@@ -105,6 +105,12 @@ public class LabTests {
                 playlist.remove(0) == song1
                         && playlist.getCount() == 1);
 
+        check("Year 1899 becomes 0", new Artist("A", "pop", 1899).getDebutYear() == 0);
+        check("3601 seconds becomes 0", new Song("S", artist, 3601).getSeconds() == 0);
+        check("Capacity 0 becomes 1", new Playlist("P", 0).getCapacity() == 1);
+        check("Capacity 101 becomes 100", new Playlist("P", 101).getCapacity() == 100);
+        check("duration 185 is 3:05", new Song("S", artist, 185).duration().equals("3:05"));
+
         // RESULTS
 
         System.out.println("\n===== TEST RESULTS =====");
